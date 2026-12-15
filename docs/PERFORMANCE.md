@@ -243,6 +243,9 @@ Possible contributing factors include compiler optimization, node representation
 
 Their individual contributions have not been isolated through profiling. Generic programming itself should not be assumed to directly cause the measured performance improvements.
 
+In hindsight the results highlight the importance of evaluating algorithm performance across multiple metrics rather than execution time in isolation.
+While earlier implementation stages introduced additional memory overhead to improve state lookup efficiency, V4 demonstrates that architectural generalization can coexist with reductions in both execution time and memory consumption.
+
 ---
 
 ## Heuristic Analysis
